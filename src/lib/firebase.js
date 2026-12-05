@@ -2,12 +2,12 @@ import { initializeApp, getApps, getApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAGE_BUCKET",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyBhdm_IKT6DS_UvcGzVb2BHIJ4mUBVXkOI",
+  authDomain: "instagrm-9dcd7.firebaseapp.com",
+  projectId: "instagrm-9dcd7",
+  storageBucket: "instagrm-9dcd7.firebasestorage.app",
+  messagingSenderId: "410219805431",
+  appId: "1:410219805431:web:6216ec18b49038c4c671f2",
 };
 
 const app = !getApps().length ? initializeApp(firebaseConfig) : getApp();
